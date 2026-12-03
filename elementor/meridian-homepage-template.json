@@ -1,0 +1,270 @@
+{
+  "title": "Meridian Financial Academy - Homepage",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "template": "page-elementor.php",
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "hero-section-wrap",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1180 },
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "column": "48", "row": "32", "unit": "px" },
+        "padding": { "unit": "px", "top": "72", "right": "16", "bottom": "72", "left": "16" },
+        "background_background": "classic",
+        "background_color": "#F8FAFC",
+        "css_classes": "hero-section"
+      },
+      "elements": [
+        {
+          "id": "hero-left-col",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "width": { "unit": "%", "size": 54 }, "width_mobile": { "unit": "%", "size": 100 } },
+          "elements": [
+            {
+              "id": "hero-eyebrow",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div class=\"eyebrow-badge\"><span class=\"status-dot\"></span><span>Fiduciary-Grade Financial Education &bull; Zero Product Sales</span></div>"
+              }
+            },
+            {
+              "id": "hero-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Make Confident Financial Decisions Backed by Real Frameworks.",
+                "header_size": "h1",
+                "title_color": "#0B132B",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": { "unit": "px", "size": 48 },
+                "typography_font_size_mobile": { "unit": "px", "size": 32 },
+                "typography_font_weight": "800",
+                "typography_line_height": { "unit": "em", "size": 1.12 }
+              }
+            },
+            {
+              "id": "hero-subtext",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p class=\"hero-subtitle\">Meridian Financial Academy equips professionals, founders, and households with institutional-grade investing literacy, tax-aware planning models, and advisor-led workshops.</p>"
+              }
+            },
+            {
+              "id": "hero-cta-row",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_gap": { "column": "14", "row": "14", "unit": "px" }
+              },
+              "elements": [
+                {
+                  "id": "hero-primary-btn",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Start Your Learning Plan",
+                    "link": { "url": "#contact" },
+                    "background_color": "#047857",
+                    "button_text_color": "#FFFFFF",
+                    "border_radius": { "unit": "px", "top": "8", "right": "8", "bottom": "8", "left": "8" },
+                    "text_padding": { "unit": "px", "top": "14", "right": "24", "bottom": "14", "left": "24" }
+                  }
+                },
+                {
+                  "id": "hero-secondary-btn",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Explore Free Resources",
+                    "link": { "url": "#resources" },
+                    "background_color": "#FFFFFF",
+                    "button_text_color": "#0B132B",
+                    "border_border": "solid",
+                    "border_width": { "unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1" },
+                    "border_color": "#CBD5E1",
+                    "border_radius": { "unit": "px", "top": "8", "right": "8", "bottom": "8", "left": "8" },
+                    "text_padding": { "unit": "px", "top": "14", "right": "24", "bottom": "14", "left": "24" }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero-right-col",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "width": { "unit": "%", "size": 46 }, "width_mobile": { "unit": "%", "size": 100 } },
+          "elements": [
+            {
+              "id": "hero-dashboard-html",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div class=\"dashboard-card\"><div class=\"dash-header\"><div><span class=\"dash-label\">Sample Wealth Model</span><strong class=\"dash-title\">Long-Term Financial Independence Track</strong></div><span class=\"dash-badge\">+14.2% Savings Rate</span></div><div class=\"dash-kpis\"><div class=\"kpi-box\"><span class=\"kpi-name\">Projected 10Y Portfolio</span><strong class=\"kpi-value\">$486,400</strong><span class=\"kpi-delta positive\">On target (+8.4%)</span></div><div class=\"kpi-box\"><span class=\"kpi-name\">Emergency Runway</span><strong class=\"kpi-value\">7.5 Months</strong><span class=\"kpi-delta\">Reserve funded</span></div></div></div>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services-section-wrap",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_element_id": "services",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1180 },
+        "padding": { "unit": "px", "top": "72", "right": "16", "bottom": "72", "left": "16" }
+      },
+      "elements": [
+        {
+          "id": "services-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Practical Financial Education Built for Real Life",
+            "header_size": "h2",
+            "title_color": "#0B132B"
+          }
+        },
+        {
+          "id": "services-cards-row",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_gap": { "column": "20", "row": "20", "unit": "px" }
+          },
+          "elements": [
+            {
+              "id": "svc-1",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "1-on-1 Financial Coaching",
+                "description_text": "Private, conflict-free sessions to audit cash flow, structure debt payoff, and map retirement milestones.",
+                "primary_color": "#047857",
+                "css_classes": "service-card"
+              }
+            },
+            {
+              "id": "svc-2",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Portfolio & Tax Bootcamps",
+                "description_text": "Six-week live cohorts teaching asset allocation, low-cost indexing, and tax-loss harvesting.",
+                "primary_color": "#047857",
+                "css_classes": "service-card featured-card"
+              }
+            },
+            {
+              "id": "svc-3",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Corporate Financial Wellness",
+                "description_text": "Turnkey financial literacy workshops for high-growth teams navigating 401(k) plans, RSUs, and benefits.",
+                "primary_color": "#047857",
+                "css_classes": "service-card"
+              }
+            },
+            {
+              "id": "svc-4",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Founder Finance Clinics",
+                "description_text": "Focused education for founders covering runway modeling, treasury yield, and personal liquidity.",
+                "primary_color": "#047857",
+                "css_classes": "service-card"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources-section-wrap",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_element_id": "resources",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1180 },
+        "background_background": "classic",
+        "background_color": "#F8FAFC",
+        "padding": { "unit": "px", "top": "72", "right": "16", "bottom": "72", "left": "16" }
+      },
+      "elements": [
+        {
+          "id": "resources-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Open Toolkits, Playbooks & Models",
+            "header_size": "h2",
+            "title_color": "#0B132B"
+          }
+        },
+        {
+          "id": "resources-grid-html",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div class=\"resources-grid\"><article class=\"resource-card\"><div class=\"resource-meta\"><span class=\"tag tag-emerald\">Playbook</span><span class=\"read-time\">12 min read</span></div><h3>The Index Portfolio Architecture Guide</h3><p>Design a globally diversified, low-fee portfolio aligned with your risk capacity and time horizon.</p><a href=\"#contact\" class=\"resource-action\">Request PDF Guide &rarr;</a></article><article class=\"resource-card\"><div class=\"resource-meta\"><span class=\"tag tag-navy\">Spreadsheet</span><span class=\"read-time\">Excel &amp; Sheets</span></div><h3>Automated Cash-Flow &amp; Runway Ledger</h3><p>Track fixed obligations, savings velocity, and emergency fund targets in a monthly template.</p><a href=\"#contact\" class=\"resource-action\">Get Template Copy &rarr;</a></article><article class=\"resource-card\"><div class=\"resource-meta\"><span class=\"tag tag-amber\">Workshop</span><span class=\"read-time\">38 min video</span></div><h3>Equity Compensation: RSUs, ISOs &amp; AMT</h3><p>Breakdown of vesting schedules, withholding gaps, 83(b) elections, and concentration rules.</p><a href=\"#contact\" class=\"resource-action\">Watch Briefing &rarr;</a></article></div>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact-section-wrap",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_element_id": "contact",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1180 },
+        "padding": { "unit": "px", "top": "72", "right": "16", "bottom": "72", "left": "16" }
+      },
+      "elements": [
+        {
+          "id": "contact-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Start Your Financial Education Journey",
+            "header_size": "h2",
+            "title_color": "#0B132B"
+          }
+        },
+        {
+          "id": "contact-form-html",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<div class=\"contact-form-card\"><form id=\"contact-form\" class=\"contact-form\" novalidate><div class=\"form-row\"><div class=\"form-field\"><label for=\"full-name\">Full Name *</label><input type=\"text\" id=\"full-name\" name=\"fullName\" required><span class=\"field-error\" id=\"error-full-name\"></span></div><div class=\"form-field\"><label for=\"email\">Email Address *</label><input type=\"email\" id=\"email\" name=\"email\" required><span class=\"field-error\" id=\"error-email\"></span></div></div><div class=\"form-field\"><label for=\"interest\">Program Interest</label><select id=\"interest\" name=\"interest\"><option value=\"coaching\">1-on-1 Financial Coaching</option><option value=\"bootcamp\">Portfolio &amp; Tax Bootcamp</option><option value=\"corporate\">Corporate Financial Wellness</option><option value=\"resources\">Free Toolkits &amp; Playbooks</option></select></div><div class=\"form-field\"><label for=\"message\">How can we help? *</label><textarea id=\"message\" name=\"message\" rows=\"4\" required></textarea><span class=\"field-error\" id=\"error-message\"></span></div><div class=\"form-checkbox\"><input type=\"checkbox\" id=\"consent\" name=\"consent\" required><label for=\"consent\">I agree to receive educational resources and consultation follow-up.</label></div><span class=\"field-error\" id=\"error-consent\"></span><button type=\"submit\" class=\"btn btn-primary btn-lg btn-block\" id=\"contact-submit\">Send Inquiry</button><div class=\"form-status\" id=\"form-status\" hidden></div></form></div>"
+          }
+        }
+      ]
+    }
+  ]
+}
